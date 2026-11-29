@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       '@ai-sdk/anthropic':
-        specifier: 2.0.115
-        version: 2.0.115(zod@4.1.13)
+        specifier: 2.0.117
+        version: 2.0.117(zod@4.1.13)
       '@internationalized/date':
         specifier: 3.10.1
         version: 3.10.1
@@ -31,8 +31,8 @@ importers:
         specifier: 10.2.4
         version: 10.2.4(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@nuxt/schema@4.2.2)(@vue/compiler-dom@3.5.46)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.15.15)(drizzle-orm@0.44.7(@cloudflare/workers-types@4.20260702.1)(@libsql/client@0.15.15)(@opentelemetry/api@1.9.0)(kysely@0.28.20)))(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(ioredis@5.11.1)(jiti@2.7.0)(rollup@4.68.8)(typescript@5.9.3)(vite@7.3.8(@types/node@24.10.15)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.51.4)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.46(typescript@5.9.3))
       ai:
-        specifier: 5.0.292
-        version: 5.0.292(zod@4.1.13)
+        specifier: 5.0.294
+        version: 5.0.294(zod@4.1.13)
       better-auth:
         specifier: 1.3.34
         version: 1.3.34(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vue@3.5.46(typescript@5.9.3))
@@ -100,8 +100,8 @@ importers:
 
 packages:
 
-  '@ai-sdk/anthropic@2.0.115':
-    resolution: {integrity: sha512-wc1rU69QIqHksPKeWmcQiwdg1fYJXVFGa5wVlEvIqxqtFWeXe3arISBpX28A+IvS7MvbF7xL/fykr1mpbs/M1A==}
+  '@ai-sdk/anthropic@2.0.117':
+    resolution: {integrity: sha512-7V4L+4kOLEm31lDbj4IzohoXE3+NAx3ufaHWYZ52kVZpW6VGXsI20G6Pb3QkMmYYd8qvlVWMXF1pDAx95zpQ0A==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -112,8 +112,20 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
+  '@ai-sdk/gateway@2.0.185':
+    resolution: {integrity: sha512-0tP8ZoPEjxy72935IQfO84EBzci7Ei+/UylakMsksbR2Wuq+/zkLX17fOPj8Q8AZy+otoymEUeWBKvuV1Ym+Cw==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
   '@ai-sdk/provider-utils@3.0.46':
     resolution: {integrity: sha512-rR+mVZfYcED05F3f7eTDVg+8SGHHLxDn5Xcp71IpQkQVDFy7brgKBC8pbbi347vT4GJz3kXMSEuf6PXpJC1NFg==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  '@ai-sdk/provider-utils@3.0.48':
+    resolution: {integrity: sha512-pibs201e7/4fTHRUF/rUa5NKcbxbefRQl0Ujvd/EqLo6eA+IMzeBCrI2vVpusTcatSILKiZIjXX5gVXMPOoYUg==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -3275,6 +3287,12 @@ packages:
 
   ai@5.0.292:
     resolution: {integrity: sha512-SXzfGeR+7tuBjRvbJbEzgWmmdLkUYtNOhazAOrEwOpYOiNrCKaoQg38FxqdhDJ9jbGcxgWNEJZsseD5R6JZ06g==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  ai@5.0.294:
+    resolution: {integrity: sha512-qZyXINojJR7Ba6gwV2pK/b05R1kAoEEyzgW0zoZCQA79jIfi2Qgh3Q9wmkNRcJlk8ezel1Avp9Mk/BEEkeyl+g==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -6707,10 +6725,10 @@ packages:
 
 snapshots:
 
-  '@ai-sdk/anthropic@2.0.115(zod@4.1.13)':
+  '@ai-sdk/anthropic@2.0.117(zod@4.1.13)':
     dependencies:
       '@ai-sdk/provider': 2.0.5
-      '@ai-sdk/provider-utils': 3.0.46(zod@4.1.13)
+      '@ai-sdk/provider-utils': 3.0.48(zod@4.1.13)
       zod: 4.1.13
 
   '@ai-sdk/gateway@2.0.183(zod@4.1.13)':
@@ -6720,7 +6738,22 @@ snapshots:
       '@vercel/oidc': 3.1.0
       zod: 4.1.13
 
+  '@ai-sdk/gateway@2.0.185(zod@4.1.13)':
+    dependencies:
+      '@ai-sdk/provider': 2.0.5
+      '@ai-sdk/provider-utils': 3.0.48(zod@4.1.13)
+      '@vercel/oidc': 3.1.0
+      zod: 4.1.13
+
   '@ai-sdk/provider-utils@3.0.46(zod@4.1.13)':
+    dependencies:
+      '@ai-sdk/provider': 2.0.5
+      '@standard-schema/spec': 1.1.0
+      eventsource-parser: 3.1.1
+      undici: 5.29.0
+      zod: 4.1.13
+
+  '@ai-sdk/provider-utils@3.0.48(zod@4.1.13)':
     dependencies:
       '@ai-sdk/provider': 2.0.5
       '@standard-schema/spec': 1.1.0
@@ -9998,6 +10031,14 @@ snapshots:
       '@ai-sdk/gateway': 2.0.183(zod@4.1.13)
       '@ai-sdk/provider': 2.0.5
       '@ai-sdk/provider-utils': 3.0.46(zod@4.1.13)
+      '@opentelemetry/api': 1.9.0
+      zod: 4.1.13
+
+  ai@5.0.294(zod@4.1.13):
+    dependencies:
+      '@ai-sdk/gateway': 2.0.185(zod@4.1.13)
+      '@ai-sdk/provider': 2.0.5
+      '@ai-sdk/provider-utils': 3.0.48(zod@4.1.13)
       '@opentelemetry/api': 1.9.0
       zod: 4.1.13
 
